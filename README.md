@@ -1,2 +1,1 @@
-# exerc-cios_ebac
-exercícios da EBAC do curso de Qualidade de software
+Exercício Ebac
